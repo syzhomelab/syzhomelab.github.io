@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f6f1">
+  <meta name="theme-color" content="#ffffff">
   <meta name="author" content="Syed Zaman">
   <meta name="description" content="Syed Zaman — Perth-based Cyber Security and SIEM Engineer. Detection engineering, Microsoft Sentinel, CrowdStrike, vulnerability management and identity security.">
   <meta property="og:type" content="website">
@@ -32,21 +32,24 @@
   <main id="content">
     
 <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="intro"><p class="location">Perth, Western Australia</p><h1 id="hero-title">Syed <em>Zaman.</em></h1>
-        <p class="role">Cyber Security &amp; SIEM Engineer</p><p class="lede">I build detections and connect security platforms so analysts can trace an alert from the first signal through to response.</p>
-        <a class="cta" href="#work">View selected work <span aria-hidden="true">↓</span></a></div>
-      <aside class="instrument" aria-labelledby="instrument-title"><div class="instrument-head"><h2 id="instrument-title">Detection workflow</h2><small>Illustrative</small></div>
-        <div class="wave" aria-hidden="true"></div><div class="cy-switch"><div class="cy-tabs" role="group" aria-label="Security workflow stage"><button type="button" class="active" data-cy-step="ingest" aria-pressed="true">Ingest</button><button type="button" data-cy-step="detect" aria-pressed="false">Detect</button><button type="button" data-cy-step="respond" aria-pressed="false">Respond</button></div></div>
-        <div class="cy-code" id="cy-stage" aria-live="polite" aria-atomic="true"><div class="cy-code-head"><span>01 / LOG INTEGRATION</span><span>pipeline.yaml</span></div><div class="cy-code-lines"><div><i>01</i><b>source</b>: customer telemetry</div><div><i>02</i><b>destination</b>: SIEM workspace</div><div><i>03</i><b>checks</b>: quality, parsing, coverage</div><div><i>04</i><em># Make every signal usable.</em></div></div></div>
-        </aside></section>
-    <section class="section work-section" id="work" aria-labelledby="work-title"><div class="wrap"><div class="center-heading"><h2 id="work-title">Selected work</h2></div><div class="work-list">
-      <article class="work-item"><span class="work-num">01</span><div><span class="work-type">DETECTION-AS-CODE</span><h3>Managing security detections as engineering assets.</h3><p>Used Azure DevOps repositories and pipelines to manage and deploy Microsoft Sentinel analytics content across customer environments, while reviewing and tuning rules to match real operational needs.</p></div></article>
-      <article class="work-item"><span class="work-num">02</span><div><span class="work-type">PLATFORM INTEGRATION</span><h3>Making endpoint, identity and SIEM platforms work together.</h3><p>Integrated log sources and endpoint workflows, resolved parsing and log-quality issues, and connected CrowdStrike notifications with SIEM alerting and incident-response processes.</p></div></article>
-      <article class="work-item"><span class="work-num">03</span><div><span class="work-type">BLUE-TEAM OPERATIONS</span><h3>Security operations where reliability is essential.</h3><p>At Water Corporation, investigated SOC alerts and supported incident response, firewall changes, endpoint controls and security operations in an environment with critical infrastructure and SCADA systems.</p></div></article>
+      <div class="intro"><p class="location">Security engineering · Perth, WA</p>
+        <h1 id="hero-title">Detection<br><span>engineering.</span></h1>
+        <p class="lede">I build the platforms behind the alert. My work connects SIEM, endpoint and identity signals so analysts can see what happened and decide how to respond.</p>
+        <a class="cta" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="sculpture"><img src="signal-stack.webp" width="840" height="800" alt="" fetchpriority="high"></div>
+    </section>
+    <section class="section work-section" id="work" aria-labelledby="work-title"><div class="wrap"><div class="center-heading"><h2 id="work-title">Selected work</h2></div><div class="work-layout"><div class="work-list">
+      <details name="portfolio-projects" class="project" open><summary><span class="project-no">01</span><span>Deploying Sentinel detections as code</span></summary><p>Used Azure DevOps repositories and pipelines to manage and deploy Microsoft Sentinel analytics content across customer environments, while reviewing and tuning rules to match real operational needs.</p></details>
+      <details name="portfolio-projects" class="project"><summary><span class="project-no">02</span><span>Connecting endpoint and identity signals</span></summary><p>Integrated log sources and endpoint workflows, resolved parsing and log-quality issues, and connected CrowdStrike notifications with SIEM alerting and incident-response processes.</p></details>
+      <details name="portfolio-projects" class="project"><summary><span class="project-no">03</span><span>Blue-team operations at Water Corporation</span></summary><p>At Water Corporation, investigated SOC alerts and supported incident response, firewall changes, endpoint controls and security operations in an environment with critical infrastructure and SCADA systems.</p></details>
 
-      <article class="work-item"><span class="work-num">04</span><div><span class="work-type">VULNERABILITY OPERATIONS</span><h3>Turning vulnerability findings into planned action.</h3><p>Supported Qualys patching jobs and vulnerability platform maintenance, reviewed Tenable scan results and AusCERT bulletins, and automated repeatable patching and cleanup tasks.</p></div></article>
-      <article class="work-item"><span class="work-num">05</span><div><span class="work-type">IDENTITY &amp; ACCESS CONTROLS</span><h3>Strengthening the controls around who can access what.</h3><p>Supported CrowdStrike Identity Protection and Microsoft Entra ID, managed Active Directory permissions and Group Policy settings, and followed approved access and change processes.</p></div></article>
-    </div></div></section>
+      <details name="portfolio-projects" class="project"><summary><span class="project-no">04</span><span>From scan findings to scheduled fixes</span></summary><p>Supported Qualys patching jobs and vulnerability platform maintenance, reviewed Tenable scan results and AusCERT bulletins, and automated repeatable patching and cleanup tasks.</p></details>
+      <details name="portfolio-projects" class="project"><summary><span class="project-no">05</span><span>Managing identity and access</span></summary><p>Supported CrowdStrike Identity Protection and Microsoft Entra ID, managed Active Directory permissions and Group Policy settings, and followed approved access and change processes.</p></details>
+    </div><aside class="instrument" aria-labelledby="instrument-title"><div class="instrument-head"><h2 id="instrument-title">Detection workflow</h2><small>Illustrative</small></div>
+        <div class="cy-switch"><div class="cy-tabs" role="group" aria-label="Security workflow stage"><button type="button" class="active" data-cy-step="ingest" aria-pressed="true">Ingest</button><button type="button" data-cy-step="detect" aria-pressed="false">Detect</button><button type="button" data-cy-step="respond" aria-pressed="false">Respond</button></div></div>
+        <div class="cy-code" id="cy-stage" aria-live="polite" aria-atomic="true"><div class="cy-code-head"><span>01 / LOG INTEGRATION</span><span>pipeline.yaml</span></div><div class="cy-code-lines"><div><i>01</i><b>source</b>: customer telemetry</div><div><i>02</i><b>destination</b>: SIEM workspace</div><div><i>03</i><b>checks</b>: quality, parsing, coverage</div><div><i>04</i><em># Make every signal usable.</em></div></div></div>
+        </aside></div></div></section>
     <section class="section about-section" id="about" aria-labelledby="about-title">
       <div class="wrap about-layout">
         <div class="section-heading"><h2 id="about-title">About me</h2></div>
