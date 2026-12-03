@@ -4,7 +4,7 @@ A personal cybersecurity engineering portfolio published with GitHub Pages.
 
 ## The concept
 
-A deliberately technical yet refined design: midnight-slate, restrained mint accents, an illustrative security engineering workbench, and examples of real engineering work. Built to show the disciplines behind reliable security operations without pretending to display live customer telemetry.
+A deliberately technical yet refined design: grey surfaces, black shadows, selective red accents, an illustrative security engineering workbench, and examples of real engineering work. Built to show the disciplines behind reliable security operations without pretending to display live customer telemetry.
 
 ## What's included
 
